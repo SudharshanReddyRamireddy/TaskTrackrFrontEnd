@@ -1,0 +1,116 @@
+.task-detail-page {
+  padding: 20px;
+  background: linear-gradient(to right, #f5f7fa, #c3cfe2);
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.task-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.task-header h1 {
+  font-size: 30px;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.task-header p {
+  color: #555;
+  font-size: 15px;
+}
+
+.task-detail-card {
+  width: 100%;
+  max-width: 700px;
+  padding: 24px;
+  border-radius: 12px;
+  background-color: #fff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+.section {
+  margin-bottom: 20px;
+  border-left: 4px solid #007bff;
+  padding-left: 16px;
+}
+
+.section h3 {
+  color: #007bff;
+  margin-bottom: 6px;
+  font-size: 18px;
+}
+
+.section p {
+  margin: 6px 0;
+  font-size: 14.5px;
+  color: #333;
+}
+
+.status-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.switch-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.status-label {
+  font-weight: bold;
+  color: #444;
+  font-size: 14px;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-size: 14px;
+}
+
+.save-btn {
+  background-color: #28a745;
+  color: white;
+}
+
+.back-btn {
+  background-color: #dc3545;
+  color: white;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.loading {
+  text-align: center;
+  font-size: 18px;
+  margin-top: 100px;
+  color: #333;
+}

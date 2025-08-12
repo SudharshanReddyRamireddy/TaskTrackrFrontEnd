@@ -1,25 +1,34 @@
-import logo from './logo.svg';
-import './App.css';
+import React, { Component } from "react";
+import { BrowserRouter as Router, Route, Switch, Redirect } from "react-router-dom";
+import { isAuthenticated } from "./utils/auth";
+import AppLayout from "./components/layouts/AppLayout";
+import Login from "./components/pages/Login";
+import Loader from "./components/Loader";
+import { LoadingProvider } from "./context/LoadingContext";
 
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+class App extends Component {
+  render() {
+    return (
+      <LoadingProvider>
+        <Router>
+          <Loader />
+          <Switch>
+            <Route exact path="/login" component={Login} />
+            <Route
+              path="/"
+              render={(props) =>
+                isAuthenticated() ? (
+                  <AppLayout {...props} />
+                ) : (
+                  <Redirect to="/login" />
+                )
+              }
+            />
+          </Switch>
+        </Router>
+      </LoadingProvider>
+    );
+  }
 }
 
 export default App;

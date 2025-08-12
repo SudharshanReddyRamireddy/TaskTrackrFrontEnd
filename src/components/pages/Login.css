@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(to right, #667eea, #764ba2);
+  margin: 0;
+  padding: 0;
+}
+
+.modern-login-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 100vh;
+}
+
+.modern-login-form {
+  background-color: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.modern-logo{
+    width: 35%;
+    height: 35%;
+    border-radius: 20%;
+}
+
+.modern-title {
+  margin-bottom: 30px;
+  font-size: 28px;
+  color: #333;
+  font-weight: 600;
+}
+
+.modern-input {
+  width: 100%;
+  padding: 12px 16px;
+  margin-bottom: 18px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+}
+
+.modern-input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.password-wrapper {
+  position: relative;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 14px;
+  top: 12px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.modern-login-button {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(to right, #667eea, #764ba2);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.modern-login-button:hover {
+  background: linear-gradient(to right, #5a67d8, #6b46c1);
+}
+
+.modern-error {
+  color: red;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.modern-register-text {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.modern-register-text a {
+  color: #667eea;
+  text-decoration: none;
+}
+
+.modern-register-text a:hover {
+  text-decoration: underline;
+}

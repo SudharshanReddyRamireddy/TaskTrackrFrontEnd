@@ -1,38 +1,60 @@
-.App {
-  text-align: center;
+/* App.css */
+.app-container {
+  display: flex;
+  border: solid 1px blue; /* For debugging */
+  margin-top: 70px;
+  width: 50%;
+  margin-left: 235px;
+  height: calc(100vh - 97px);
+  width: 81%;
+  padding: 10px;
+  position: fixed;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.main-content {
+  flex: 1;
+  padding: 1rem;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Sidebar.css */
+.sidebar {
+  width: 500px;
+  background-color: #f4f4f4;
+  padding: 1rem;
+  height: 83%;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  justify-content: space-around;
+  color: red;
+
 }
 
-.App-link {
-  color: #61dafb;
+.sidebar a {
+  margin-bottom: 1rem;
+  text-decoration: none;
+  color: #333;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.sidebar a:hover {
+  text-decoration: underline;
+}
+
+/* *************** */
+
+/* App.css */
+.main-page {
+  display: flex;
+  flex-direction: column;
+  height: 100%; /* Full viewport height */
+  
+}
+
+
+.main-content {
+  padding: 10px;
+  overflow-y: scroll;
+  white-space: nowrap; /* Prevent wrapping of content */
+  border: solid 1px black;
+  overflow-y: scroll;
+  
 }
